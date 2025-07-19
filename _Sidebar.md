@@ -19,3 +19,6 @@
 * [Xenon Tanks](https://github.com/ChrisAdderley/NearFuturePropulsion/wiki/Xenon-Tanks)
 * [Argon Tanks](https://github.com/ChrisAdderley/NearFuturePropulsion/wiki/Argon-Tanks)
 * [Lithium Tanks](https://github.com/ChrisAdderley/NearFuturePropulsion/wiki/Lithium-Tanks)
+
+### Modules
+* [ModuleVariableISPEngine](https://github.com/post-kerbin-mining-corporation/NearFuturePropulsion/wiki/ModuleVariableISPEngine)
