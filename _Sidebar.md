@@ -22,3 +22,4 @@
 
 ### Modules
 * [ModuleVariableISPEngine](https://github.com/post-kerbin-mining-corporation/NearFuturePropulsion/wiki/ModuleVariableISPEngine)
+* [ModuleVariablePowerEngine](https://github.com/post-kerbin-mining-corporation/NearFuturePropulsion/wiki/ModuleVariablePowerEngine)
